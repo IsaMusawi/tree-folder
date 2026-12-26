@@ -14,6 +14,7 @@ class TreeNode:
     children: List["TreeNode"] = field(default_factory=list)
     checked: bool = True
     visible: bool = True
+    expanded: bool = True  # State baru untuk Expand/Collapse
 
     def set_checked_recursive(self, state: bool) -> None:
         """Mengubah status centang node ini beserta seluruh turunannya secara rekursif."""
@@ -28,3 +29,18 @@ class TreeNode:
             while curr is not None:
                 curr.checked = True
                 curr = curr.parent
+
+    def is_effectively_visible(self) -> bool:
+        """
+        Node tampil di UI jika:
+        1. Node tersebut lolos filter pencarian (`self.visible == True`), DAN
+        2. Seluruh folder induk di atasnya dalam keadaan terbuka (`expanded == True`).
+        """
+        if not self.visible:
+            return False
+        curr = self.parent
+        while curr is not None:
+            if not curr.expanded:
+                return False
+            curr = curr.parent
+        return True

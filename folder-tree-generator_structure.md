@@ -2,20 +2,26 @@
 
 ```text
 folder-tree-generator/
-├── core/
-│   ├── __init__.py
-│   ├── exporter.py
-│   ├── preset.py
-│   └── scanner.py
-├── models/
-│   ├── __init__.py
-│   └── tree_node.py
-├── ui/
-│   ├── __init__.py
-│   └── app_window.py
+├── src/
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── exporter.py
+│   │   ├── preset.py
+│   │   ├── scanner.py
+│   │   └── workers.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── tree_node.py
+│   ├── ui/
+│   │   ├── __init__.py
+│   │   ├── app_window.py
+│   │   └── theme.py
+│   └── .defaultignore
+├── .gitignore
+├── folder-tree-generator_structure.md
 ├── main.py
 ├── README.md
 └── requirements.txt
 ```
 
-**Ringkasan:** 3 folder, 11 file disertakan.
+**Ringkasan:** 4 folder, 16 file disertakan.

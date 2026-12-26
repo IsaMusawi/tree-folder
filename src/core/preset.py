@@ -1,5 +1,5 @@
 import json
-from core.scanner import DirectoryScanner
+from src.core.scanner import DirectoryScanner
 
 
 class PresetManager:

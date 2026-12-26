@@ -1,0 +1,39 @@
+# Version Control & OS
+.git/
+.svn/
+.hg/
+.DS_Store
+Thumbs.db
+
+# Python Environment & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+.env/
+
+# Java / JVM Build (Maven & Gradle)
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+
+# Node.js / Frontend Build
+node_modules/
+dist/
+.next/
+.nuxt/
+out/
+
+# IDE & Editor
+.idea/
+.vscode/
+*.swp
+*.swo
